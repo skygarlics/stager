@@ -285,12 +285,12 @@
       "updatedAt": "2026-05-15T13:12:55.848Z"
     },
     "21F": {
-      "cleared": false,
-      "autoCleared": false,
-      "sCount": 5,
+      "cleared": true,
+      "autoCleared": true,
+      "sCount": 6,
       "needed": 6,
       "bossFail": false,
-      "updatedAt": "2026-05-15T13:13:21.803Z"
+      "updatedAt": "2026-12-14T10:57:09.458Z"
     },
     "20F": {
       "cleared": false,
@@ -309,5 +309,5 @@
       "updatedAt": "2026-05-24T10:19:15.544Z"
     }
   },
-  "lastUpdated": "2026-12-14T10:57:05.873Z"
+  "lastUpdated": "2026-12-14T10:57:09.458Z"
 }
