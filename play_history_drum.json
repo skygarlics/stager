@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "route": "drum",
-  "selectedFloorIndex": 20,
+  "selectedFloorIndex": 21,
   "rankStore": {
     "2F|0": "S",
     "2F|1": "S",
@@ -17,7 +17,8 @@
     "21F|6": "S",
     "21F|3": "S",
     "21F|4": "S",
-    "21F|1": "S"
+    "21F|1": "S",
+    "22F|6": "S"
   },
   "floorStatuses": {
     "38F": {
@@ -309,5 +310,5 @@
       "updatedAt": "2026-05-24T10:19:15.544Z"
     }
   },
-  "lastUpdated": "2026-12-14T10:57:09.458Z"
+  "lastUpdated": "2026-12-14T11:06:47.220Z"
 }
