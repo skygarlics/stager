@@ -16,7 +16,8 @@
     "21F|8": "S",
     "21F|6": "S",
     "21F|3": "S",
-    "21F|4": "S"
+    "21F|4": "S",
+    "21F|1": "S"
   },
   "floorStatuses": {
     "38F": {
@@ -286,7 +287,7 @@
     "21F": {
       "cleared": false,
       "autoCleared": false,
-      "sCount": 4,
+      "sCount": 5,
       "needed": 6,
       "bossFail": false,
       "updatedAt": "2026-05-15T13:13:21.803Z"
@@ -308,5 +309,5 @@
       "updatedAt": "2026-05-24T10:19:15.544Z"
     }
   },
-  "lastUpdated": "2026-12-14T10:56:49.565Z"
+  "lastUpdated": "2026-12-14T10:57:05.873Z"
 }
